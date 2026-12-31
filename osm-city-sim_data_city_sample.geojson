@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "highway": "primary", "name": "Jl. Merdeka (Sample)" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[99.055, 2.968], [99.075, 2.972]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "building": "yes", "amenity": "townhall", "name": "Balai Kota (Sample)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[99.064, 2.969], [99.067, 2.969], [99.067, 2.971], [99.064, 2.971], [99.064, 2.969]]]
+      }
+    }
+  ]
+}
