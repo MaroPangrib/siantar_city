@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSM City Simulation — Web Edition</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-title" id="cityName">Pematang Siantar</div>
+    <div class="hud-clock" id="cityClock">--:-- WIB</div>
+    <div class="hud-meta" id="cityWeather">Memuat cuaca...</div>
+    <div class="hud-controls">
+      <button id="btnSim" type="button">Pause Simulasi</button>
+      <button id="btnReset" type="button">Reset Kamera</button>
+      <select id="mapSource" aria-label="Pilih sumber peta">
+        <option value="sample">Sample Data (Lokal)</option>
+        <option value="geojson">GeoJSON (/data/city_sample.geojson)</option>
+      </select>
+    </div>
+    <div class="hud-stats" id="simStats">Kendaraan: 0 | Populasi: 0 | Kas: Rp 0</div>
+  </div>
+
+  <canvas id="simCanvas"></canvas>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
